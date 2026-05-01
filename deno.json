@@ -1,0 +1,19 @@
+{
+  "tasks": {
+    "start": "deno run --allow-net main.ts"
+  },
+  "deploy": {
+    "project": "masterhttprelay-exit",
+    "exclude": [
+      "**/node_modules"
+    ],
+    "include": [],
+    "entrypoint": "main.ts"
+  },
+  "compilerOptions": {
+    "lib": [
+      "deno.window",
+      "dom"
+    ]
+  }
+}
